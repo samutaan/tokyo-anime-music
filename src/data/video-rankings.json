@@ -1,6 +1,6 @@
 {
-  "observedAt": "2026-12-07",
-  "updatedAt": "2026-12-07T02:31:52.439Z",
+  "observedAt": "2026-12-08",
+  "updatedAt": "2026-12-08T07:06:19.374Z",
   "method": "youtube-api-view-count",
   "source": "https://www.youtube.com/@TokyoAnimeMusic/videos",
   "groups": [
@@ -20,7 +20,7 @@
           "url": "https://www.youtube.com/watch?v=b_GCi4YP0i0",
           "duration": "2 時間 18 分 24 秒",
           "seconds": 8304,
-          "views": 1137,
+          "views": 1138,
           "position": 2
         },
         {
@@ -36,7 +36,7 @@
           "url": "https://www.youtube.com/watch?v=qXFV48hTzeo",
           "duration": "1 時間 24 分 22 秒",
           "seconds": 5062,
-          "views": 435,
+          "views": 436,
           "position": 4
         },
         {
@@ -97,7 +97,7 @@
           "url": "https://www.youtube.com/watch?v=c6jviyQrxFA",
           "duration": "4 分 11 秒",
           "seconds": 251,
-          "views": 551,
+          "views": 554,
           "position": 1
         },
         {
