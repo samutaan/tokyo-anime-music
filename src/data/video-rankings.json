@@ -1,6 +1,6 @@
 {
-  "observedAt": "2027-01-01",
-  "updatedAt": "2027-01-01T01:53:56.759Z",
+  "observedAt": "2027-01-02",
+  "updatedAt": "2027-01-02T01:58:17.101Z",
   "method": "youtube-api-view-count",
   "source": "https://www.youtube.com/@TokyoAnimeMusic/videos",
   "groups": [
@@ -113,7 +113,7 @@
           "url": "https://www.youtube.com/watch?v=0oBjirZMpqA",
           "duration": "3 分 35 秒",
           "seconds": 215,
-          "views": 221,
+          "views": 222,
           "position": 3
         },
         {
